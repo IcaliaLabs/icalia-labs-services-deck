@@ -12,6 +12,7 @@ index.html                 → the hub / landing page (lists all collateral)
 collateral/
   services-deck.html       → Services Overview deck
   placements.html          → Placements deck (cost-plus & build-operate-transfer)
+  sme-bench.html           → Subject Matter Experts (filterable SME bench)
   talent-engine.html       → Talent Operations Playbook
   icalia-talent-map.html   → Talent Distribution
 ```
